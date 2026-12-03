@@ -1,0 +1,22 @@
+# Dependencies used by the notebooks in this repository.
+# Versions are intentionally unpinned; these are not an exported lockfile.
+
+# Data processing and Parquet files
+pandas
+numpy
+pyarrow
+
+# Visualization
+matplotlib
+seaborn
+
+# Modeling
+scikit-learn
+
+# Concert data collection and geographic matching
+requests
+python-dotenv
+geopandas
+
+# Notebook environment
+notebook
