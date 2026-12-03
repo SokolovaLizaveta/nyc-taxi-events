@@ -1,0 +1,6 @@
+venue_id,venue,capacity,capacity_source_url,capacity_note
+79,Webster Hall,1400,https://www.aeggp.com/venues/webster-hall,Official AEG capacity; modern concert configuration.
+161,Radio City Music Hall,6000,https://www.msg.com/venue-rentals-event-rentals/rent-radio-city-music-hall,Before production seat reductions.
+163,Isaac Stern Auditorium / Perelman Stage,2790,https://www.carnegiehall.org/-/media/Events-Portal/PerformanceHalls/Stern/Tickets/Seating-Chart.pdf,Main hall only; includes 16 seats reserved by the venue.
+186,Madison Square Garden,19500,https://www.msg.com/venue-rentals-event-rentals/rent-madison-square-garden,Arena before production seat reductions; capacity depends on concert configuration. Not The Theater at MSG.
+239,Beacon Theatre,2800,https://www.msg.com/venue-rentals-event-rentals/rent-beacon-theatre,Официальная вместимость rental-конфигурации до production kills; не число зрителей события.
